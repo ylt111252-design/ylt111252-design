@@ -2,7 +2,7 @@
 
 # Hi, I'm Lintong
 
-I'm a computer science student looking for a software engineering internship in Malaysia. I build Android apps in Kotlin, work with Java and SQL, and use Python to check the data behind machine learning projects.
+I'm a computer science student in Malaysia. I build Android apps in Kotlin, work with Java and SQL, and use Python to check the data behind machine learning projects.
 
 ## Circadian-Mood · Android final-year project
 
